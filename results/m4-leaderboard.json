@@ -1,0 +1,106 @@
+{
+  "frequency": "Monthly",
+  "models": {
+    "Comb": {
+      "positions": {
+        "baseline": {
+          "hypothetical_rank": 20,
+          "owa_workbook_precision": 0.9199597728232596
+        },
+        "corrected": {
+          "hypothetical_rank": 29,
+          "owa_workbook_precision": 0.9470471607765335
+        }
+      },
+      "published": {
+        "mase": 0.966,
+        "owa": 0.9199597728232596,
+        "smape": 13.434
+      },
+      "published_name": "Com",
+      "reproduced_at_workbook_precision": true,
+      "unrounded_baseline_owa_minus_workbook": -3.266631639653461e-05
+    },
+    "Naive2": {
+      "positions": {
+        "baseline": {
+          "hypothetical_rank": 35,
+          "owa_workbook_precision": 1.0
+        },
+        "corrected": {
+          "hypothetical_rank": 35,
+          "owa_workbook_precision": 1.0038613968621732
+        }
+      },
+      "published": {
+        "mase": 1.063,
+        "owa": 1,
+        "smape": 14.427
+      },
+      "published_name": "Naive2",
+      "reproduced_at_workbook_precision": true,
+      "unrounded_baseline_owa_minus_workbook": 0.0
+    },
+    "SNaive": {
+      "positions": {
+        "baseline": {
+          "hypothetical_rank": 42,
+          "owa_workbook_precision": 1.1467622280555934
+        },
+        "corrected": {
+          "hypothetical_rank": 35,
+          "owa_workbook_precision": 0.9949642019728739
+        }
+      },
+      "published": {
+        "mase": 1.26,
+        "owa": 1.1467622280555934,
+        "smape": 15.988
+      },
+      "published_name": "sNaive",
+      "reproduced_at_workbook_precision": true,
+      "unrounded_baseline_owa_minus_workbook": -0.0003170535532706076
+    },
+    "Theta": {
+      "positions": {
+        "baseline": {
+          "hypothetical_rank": 17,
+          "owa_workbook_precision": 0.9068693127322615
+        },
+        "corrected": {
+          "hypothetical_rank": 18,
+          "owa_workbook_precision": 0.9139640703210069
+        }
+      },
+      "published": {
+        "mase": 0.97,
+        "owa": 0.9068693127322615,
+        "smape": 13.002
+      },
+      "published_name": "Theta",
+      "reproduced_at_workbook_precision": true,
+      "unrounded_baseline_owa_minus_workbook": -0.0003606424117112983
+    }
+  },
+  "sheet": "Point Forecasts-Frequency",
+  "submission_count": 49,
+  "top_3": [
+    {
+      "id": 118,
+      "name": "Smyl, S.",
+      "owa": 0.8360580183714019
+    },
+    {
+      "id": 72,
+      "name": "Jaganathan, S. & Prakash, P.",
+      "owa": 0.853743317722252
+    },
+    {
+      "id": 245,
+      "name": "Montero-Manso, P., Talagala, T., Hyndman, R. J. & Athanasopoulos, G.",
+      "owa": 0.8580704844143165
+    }
+  ],
+  "workbook": "https://raw.githubusercontent.com/Mcompetitions/M4-methods/6c1067e5a57161249b17289a565178dc7a3fb3ca/Evaluation%20and%20Ranks.xlsx",
+  "workbook_sha256": "9da8ca21011d747daa1de43d4157ed19ad85a089de9ba3a7da39ead78a49d51e"
+}

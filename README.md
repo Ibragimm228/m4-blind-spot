@@ -1,5 +1,7 @@
 # M4 Monthly: остаточная поправка к классическим прогнозам
 
+> Systematic residual blind spot of simple M4 Monthly baselines and a cheap causal correction (dev-tuned, frozen test, paired 99% CIs)
+
 Сезонный наивный прогноз повторяет последний сезон и не учитывает тренд. Мы
 проверяем более строгую гипотезу: даёт ли та же дешёвая поправка выигрыш, когда
 бейзлайн уже моделирует тренд (Theta и Comb) или предварительно корректирует

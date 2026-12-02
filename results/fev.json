@@ -1,0 +1,23 @@
+{
+  "split": {
+    "horizon": 28,
+    "period": 7,
+    "min_history": 35,
+    "reserve_test_windows": 20,
+    "pre_test_observations": 5892
+  },
+  "objects_attempted": 1672,
+  "objects_scored": 1672,
+  "resampling_units": 209,
+  "block_length": 13,
+  "baseline_dev_mase": 1.2507485672427092,
+  "correlation": 0.18681667935637186,
+  "correlation_ci_99": [
+    0.06860127957177896,
+    0.30539310215940774
+  ],
+  "positive_signal": true,
+  "mean_scaled_bias_when_feature_negative": -0.07746325570184495,
+  "mean_scaled_bias_when_feature_positive": 0.22327908461800744,
+  "bootstrap_draws": 4999
+}

@@ -1,0 +1,558 @@
+{
+  "archive_sha256": "c4c7a9630dd4bd11e8754d157414aeb3ecd42690d97286ded54a37f9ccbe1621",
+  "best_same_fingerprint": "TimeRSI",
+  "best_same_task_settings": "timesfm-3",
+  "best_visible_same_task_settings": "timesfm-3",
+  "data_rows": 58,
+  "fingerprint": "60f5c61c335ca94b",
+  "models": {
+    "AutoETS": {
+      "baseline_match_1e-5": true,
+      "baseline_minus_published": {
+        "MASE": -3.604054166217452e-09,
+        "SQL": 2.7637869770558154e-09,
+        "WQL": 2.288640665870645e-09
+      },
+      "hypothetical_sql_ranks": {
+        "baseline": {
+          "same_fingerprint": 20,
+          "same_task_settings": 53,
+          "visible_same_task_settings": 41
+        },
+        "corrected": {
+          "same_fingerprint": 20,
+          "same_task_settings": 53,
+          "visible_same_task_settings": 41
+        }
+      },
+      "published": {
+        "MASE": 1.595269776,
+        "SQL": 1.3820413502,
+        "WQL": 0.1027502478,
+        "file": "autoets.csv",
+        "fingerprint": "60f5c61c335ca94b",
+        "leaderboard_visible": true
+      }
+    },
+    "AutoTheta": {
+      "baseline_match_1e-5": true,
+      "baseline_minus_published": {
+        "MASE": 1.5603823122489757e-08,
+        "SQL": 2.1367845293163157e-07,
+        "WQL": 1.259992940538801e-08
+      },
+      "hypothetical_sql_ranks": {
+        "baseline": {
+          "same_fingerprint": 23,
+          "same_task_settings": 56,
+          "visible_same_task_settings": 44
+        },
+        "corrected": {
+          "same_fingerprint": 20,
+          "same_task_settings": 53,
+          "visible_same_task_settings": 41
+        }
+      },
+      "published": {
+        "MASE": 1.5801932033,
+        "SQL": 1.4186958593,
+        "WQL": 0.1055339552,
+        "file": "autotheta.csv",
+        "fingerprint": "60f5c61c335ca94b",
+        "leaderboard_visible": true
+      }
+    },
+    "Seasonal Naive": {
+      "baseline_match_1e-5": true,
+      "baseline_minus_published": {
+        "MASE": 4.1570080711039736e-11,
+        "SQL": 3.0601088329973436e-09,
+        "WQL": 2.642209534498008e-09
+      },
+      "hypothetical_sql_ranks": {
+        "baseline": {
+          "same_fingerprint": 19,
+          "same_task_settings": 52,
+          "visible_same_task_settings": 40
+        },
+        "corrected": {
+          "same_fingerprint": 18,
+          "same_task_settings": 51,
+          "visible_same_task_settings": 39
+        }
+      },
+      "published": {
+        "MASE": 1.5987746677,
+        "SQL": 1.3382664903,
+        "WQL": 0.1044921679,
+        "file": "seasonal_naive.csv",
+        "fingerprint": "60f5c61c335ca94b",
+        "leaderboard_visible": true
+      }
+    }
+  },
+  "published": {
+    "AutoARIMA": {
+      "MASE": 1.3979692312,
+      "SQL": 1.1018625514,
+      "WQL": 0.0865494548,
+      "file": "autoarima.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "AutoETS": {
+      "MASE": 1.595269776,
+      "SQL": 1.3820413502,
+      "WQL": 0.1027502478,
+      "file": "autoets.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "AutoTheta": {
+      "MASE": 1.5801932033,
+      "SQL": 1.4186958593,
+      "WQL": 0.1055339552,
+      "file": "autotheta.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "CatBoost": {
+      "MASE": 1.1560832976,
+      "SQL": 1.1560832976,
+      "WQL": 0.0842841008,
+      "file": "catboost.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "ChakraTS": {
+      "MASE": 1.0901361146387718,
+      "SQL": 0.8409258301462529,
+      "WQL": 0.057818856674747,
+      "file": "chakrats_api.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "Chronos-2": {
+      "MASE": 1.1382701719,
+      "SQL": 0.8691910278,
+      "WQL": 0.059742223,
+      "file": "chronos-2.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Chronos-Bolt": {
+      "MASE": 1.1504591796,
+      "SQL": 0.9164572424,
+      "WQL": 0.0620146905,
+      "file": "chronos-bolt.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "D-wabi": {
+      "MASE": 1.0211135454999147,
+      "SQL": 0.8126165436673836,
+      "WQL": 0.05738138634834152,
+      "file": "dwabi.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "DeepAR": {
+      "MASE": 1.1305420796,
+      "SQL": 0.9077867237,
+      "WQL": 0.0669529065,
+      "file": "deepar.csv",
+      "fingerprint": "d1c9de98a43d4097",
+      "leaderboard_visible": true
+    },
+    "Drift": {
+      "MASE": 1.5904988370000002,
+      "SQL": 1.4000667369,
+      "WQL": 0.1051661229,
+      "file": "drift.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "FlowState": {
+      "MASE": 1.1395682476,
+      "SQL": 0.9106076874,
+      "WQL": 0.0677790412,
+      "file": "flowstate.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "LightGBM": {
+      "MASE": 1.1613994614,
+      "SQL": 1.1613994614,
+      "WQL": 0.0841483377,
+      "file": "lightgbm.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Lingjiang2.0": {
+      "MASE": 1.0837549531710602,
+      "SQL": 0.8255830220437799,
+      "WQL": 0.05841265513909786,
+      "file": "lingjiang2_api.csv",
+      "fingerprint": "6ecb9443fa279368",
+      "leaderboard_visible": true
+    },
+    "Moirai-2.0": {
+      "MASE": 1.2043415014,
+      "SQL": 0.9470906528,
+      "WQL": 0.0637608291,
+      "file": "moirai-2_0.csv",
+      "fingerprint": "2d6981ffddeb4d36",
+      "leaderboard_visible": true
+    },
+    "Naive": {
+      "MASE": 1.5840542368,
+      "SQL": 1.3903868577,
+      "WQL": 0.1043182678,
+      "file": "naive.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "PDM-Femto": {
+      "MASE": 1.117672881502732,
+      "SQL": 0.8514789553003977,
+      "WQL": 0.058968461113635316,
+      "file": "pdm-femto.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": false
+    },
+    "PDM-Nano": {
+      "MASE": 1.1044503602130915,
+      "SQL": 0.8631832163209703,
+      "WQL": 0.05806408415436369,
+      "file": "pdm-nano.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "PDM-Pico": {
+      "MASE": 1.1297303947525745,
+      "SQL": 0.8668091279870028,
+      "WQL": 0.058839166396470535,
+      "file": "pdm-pico.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": false
+    },
+    "PatchTST": {
+      "MASE": 1.4337895652,
+      "SQL": 1.1665632953,
+      "WQL": 0.0838270056,
+      "file": "patchtst.csv",
+      "fingerprint": "d1c9de98a43d4097",
+      "leaderboard_visible": true
+    },
+    "Seasonal Naive": {
+      "MASE": 1.5987746677,
+      "SQL": 1.3382664903,
+      "WQL": 0.1044921679,
+      "file": "seasonal_naive.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Simons-178M": {
+      "MASE": 0.9977079520625132,
+      "SQL": 0.7872997105618664,
+      "WQL": 0.05672903574886321,
+      "file": "simons-178m.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": false
+    },
+    "Simons-25M": {
+      "MASE": 1.0803377755458596,
+      "SQL": 0.8194092333714111,
+      "WQL": 0.05790992701393692,
+      "file": "simons-25m.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": false
+    },
+    "Simons-297M": {
+      "MASE": 1.0924445733490347,
+      "SQL": 0.8131439814344311,
+      "WQL": 0.0569048355343292,
+      "file": "simons-297m.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "Simons-60M": {
+      "MASE": 1.064885154804018,
+      "SQL": 0.8100103848552818,
+      "WQL": 0.05768031760193683,
+      "file": "simons-60m.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": false
+    },
+    "Stat. Ensemble": {
+      "MASE": 1.5207401260000002,
+      "SQL": 1.2548535606,
+      "WQL": 0.0936050684,
+      "file": "stat_ensemble.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Sundial-Base": {
+      "MASE": 1.1023893836,
+      "SQL": 0.9267011801,
+      "WQL": 0.0665392831,
+      "file": "sundial-base.csv",
+      "fingerprint": "d1c9de98a43d4097",
+      "leaderboard_visible": true
+    },
+    "TFT": {
+      "MASE": 1.182196644,
+      "SQL": 0.9423287706,
+      "WQL": 0.0672958728,
+      "file": "tft.csv",
+      "fingerprint": "d1c9de98a43d4097",
+      "leaderboard_visible": true
+    },
+    "TS-ICL": {
+      "MASE": 1.1769177523649268,
+      "SQL": 0.9304031158614758,
+      "WQL": 0.0618152012896454,
+      "file": "ts-icl.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "TabPFN-TS": {
+      "MASE": 1.2574471238,
+      "SQL": 0.9762180728,
+      "WQL": 0.0684168152,
+      "file": "tabpfn-ts.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "TabPFN-TS-3": {
+      "MASE": 1.0795392998433684,
+      "SQL": 0.8451644824417806,
+      "WQL": 0.059748412824441,
+      "file": "tabpfn-ts-3.csv",
+      "fingerprint": "2d6981ffddeb4d36",
+      "leaderboard_visible": true
+    },
+    "TiRex": {
+      "MASE": 1.0650322652,
+      "SQL": 0.8182837222,
+      "WQL": 0.0583644776,
+      "file": "tirex.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "TiRex-2": {
+      "MASE": 1.038209758130582,
+      "SQL": 0.8050406740606775,
+      "WQL": 0.05818430589026755,
+      "file": "tirex-2.csv",
+      "fingerprint": "2d6981ffddeb4d36",
+      "leaderboard_visible": true
+    },
+    "TimeRSI": {
+      "MASE": 0.996641862392068,
+      "SQL": 0.7876919135712459,
+      "WQL": 0.0578990233292242,
+      "file": "TimeRSI.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "TimeRSI-1.5": {
+      "MASE": 1.040919731496953,
+      "SQL": 0.7995034213928043,
+      "WQL": 0.05714268732890657,
+      "file": "timersi-1_5.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "TimesFM-2.5": {
+      "MASE": 1.068637663,
+      "SQL": 0.8296777373,
+      "WQL": 0.0590120341,
+      "file": "timesfm-2_5.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Timestral-123M": {
+      "MASE": 0.996890547636975,
+      "SQL": 0.7871261166475986,
+      "WQL": 0.05704838707489398,
+      "file": "timestral-123m.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": false
+    },
+    "Timestral-209M": {
+      "MASE": 1.0427027872778274,
+      "SQL": 0.8034256179735324,
+      "WQL": 0.057265082241525635,
+      "file": "timestral-209m.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": true
+    },
+    "Timestral-28M": {
+      "MASE": 1.0495591512865163,
+      "SQL": 0.8023649976726499,
+      "WQL": 0.056636501200595615,
+      "file": "timestral-28m.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": false
+    },
+    "Timestral-5M": {
+      "MASE": 1.0739156899345847,
+      "SQL": 0.8194392899661361,
+      "WQL": 0.05782252948717128,
+      "file": "timestral-5m.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": false
+    },
+    "Toto-1.0": {
+      "MASE": 1.1719804165,
+      "SQL": 0.8817792488,
+      "WQL": 0.0622004808,
+      "file": "toto-1_0.csv",
+      "fingerprint": "2d6981ffddeb4d36",
+      "leaderboard_visible": true
+    },
+    "Toto-2.0-1B": {
+      "MASE": 1.1165048715,
+      "SQL": 0.8425199384000001,
+      "WQL": 0.0594182305,
+      "file": "toto-2_0-1b.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": false
+    },
+    "Toto-2.0-2.5B": {
+      "MASE": 1.1641182069,
+      "SQL": 0.8885593012,
+      "WQL": 0.0610870289,
+      "file": "toto-2_0-2_5b.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "Toto-2.0-22m": {
+      "MASE": 1.1535828877,
+      "SQL": 0.8660805833,
+      "WQL": 0.0608222803,
+      "file": "toto-2_0-22m.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Toto-2.0-313m": {
+      "MASE": 1.0424844276,
+      "SQL": 0.8193500454,
+      "WQL": 0.0586035995,
+      "file": "toto-2_0-313m.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": false
+    },
+    "Toto-2.0-4m": {
+      "MASE": 1.1099477241,
+      "SQL": 0.8594344444,
+      "WQL": 0.0622512311,
+      "file": "toto-2_0-4m.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": false
+    },
+    "Zitra-Core-3.5": {
+      "MASE": 1.1063567551466382,
+      "SQL": 0.8454974418551139,
+      "WQL": 0.058377776141312544,
+      "file": "zitra-core-3_5.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "Zitra-Titan-3.5": {
+      "MASE": 1.1009020297537166,
+      "SQL": 0.8317384484662982,
+      "WQL": 0.05793679151747309,
+      "file": "zitra-titan-3_5.csv",
+      "fingerprint": "60f5c61c335ca94b",
+      "leaderboard_visible": true
+    },
+    "chakrats-os-10m": {
+      "MASE": 1.1530886075757123,
+      "SQL": 0.9070757532902263,
+      "WQL": 0.06076583527201468,
+      "file": "chakrats-os-10m.csv",
+      "fingerprint": "9a09b12d188cfc7b",
+      "leaderboard_visible": true
+    },
+    "ci-proto": {
+      "MASE": 1.021533815255737,
+      "SQL": 0.8003980363042418,
+      "WQL": 0.05788365003424182,
+      "file": "ci-proto.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "citras-fm": {
+      "MASE": 1.1363258605604731,
+      "SQL": 0.8740599465929856,
+      "WQL": 0.062049638,
+      "file": "citras-fm.csv",
+      "fingerprint": "2d6981ffddeb4d36",
+      "leaderboard_visible": true
+    },
+    "iAmTime": {
+      "MASE": 1.1346509673333742,
+      "SQL": 0.8780588343058151,
+      "WQL": 0.059161783335741305,
+      "file": "iamtime.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "t0-beta": {
+      "MASE": 1.1204538721957558,
+      "SQL": 0.8884238709637252,
+      "WQL": 0.058907213385346234,
+      "file": "t0-beta.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "t0-gamma": {
+      "MASE": 1.1182553191417013,
+      "SQL": 0.8552343229639818,
+      "WQL": 0.05884227265976214,
+      "file": "t0-gamma.csv",
+      "fingerprint": "765631b415c5e31b",
+      "leaderboard_visible": true
+    },
+    "timeh2o-v1": {
+      "MASE": 1.0732840518955822,
+      "SQL": 0.8169563170590163,
+      "WQL": 0.05737180543665803,
+      "file": "timeh2o-v1.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": true
+    },
+    "timeh2o-v1-tiny": {
+      "MASE": 1.0260395239800162,
+      "SQL": 0.8050299299933454,
+      "WQL": 0.05724360296946303,
+      "file": "timeh2o-v1-tiny.csv",
+      "fingerprint": "b143bd8e5e538ef9",
+      "leaderboard_visible": false
+    },
+    "timesfm-3": {
+      "MASE": 0.9858990243340118,
+      "SQL": 0.7795466383050111,
+      "WQL": 0.057445607722977986,
+      "file": "timesfm-3.csv",
+      "fingerprint": "6ecb9443fa279368",
+      "leaderboard_visible": true
+    }
+  },
+  "rank_tie_tolerance_sql": 1e-06,
+  "same_fingerprint": 23,
+  "same_task_settings": 56,
+  "settings": {
+    "dataset_config": "ercot_1D",
+    "eval_metric": "SQL",
+    "horizon": "28",
+    "initial_cutoff": "-560",
+    "num_windows": "20",
+    "seasonality": "7",
+    "window_step_size": "28"
+  },
+  "source": "https://codeload.github.com/autogluon/fev/tar.gz/29b66612f057697a5bfc1d36966f269ba1a1f258",
+  "visible_same_task_settings": 44
+}

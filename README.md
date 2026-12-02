@@ -54,6 +54,9 @@ Theta нет. Это результат для M4 Monthly, не общий вы�
 [Сверка и места](results/m4-leaderboard.json) ·
 [Черновик issue](ISSUE_DRAFT.md)
 
+**Продолжение:** [fev-bench / ERCOT 1D](fev_ercot/README.md) проверяет тот же
+подход для вероятностных прогнозов Seasonal Naive, AutoETS и AutoTheta.
+
 ## Протокол / Protocol
 
 - **Бейзлайны.** Воспроизведены по [официальному R-скрипту M4][m4-r] с
